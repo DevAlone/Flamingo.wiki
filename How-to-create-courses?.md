@@ -1,11 +1,11 @@
 By default Flamingo looks for courses in "courses" page in the directory with executable file, but you can change it in settings. 
 
-## ## ## ## ## ## Course
+## Course
 
 Each course is represented with its directory, name of directory corresponds to name of course. Course directory can contain any directories like "media", "images", any files like contacts of course author, but there are special directories, which Flamingo expect to see: 
 * - modules - contain modules of the course
 
-## ## ## ## ## ## Module
+## Module
 
 Modules allows you to split course to parts and create big learning programs. For example course "Preparation to IELTS 2016" can contain such modules:
 * Listening
@@ -17,17 +17,17 @@ Some other course can contain modules like this:
 And so on. Each module is placed in its directory. 
 Course shown above would have such directory tree:
 
-Preparation to IELTS 2016
-|
--- modules
-  |
-  |-- Listening
-  |-- Writing
-  |-- Reading
+`Preparation to IELTS 2016`
+`|`
+`-- modules`
+  `|`
+  `|-- Listening`
+  `|-- Writing`
+  `|-- Reading`
 
 Module can contain lessons and sub-modules, which is placed in directory_of_module/items/
 
-## ## ## ## ## ## Lesson and sub-module
+## Lesson and sub-module
 
 Lessons is represented by files, one file = one lesson, name of file corresponds to name of lesson, but you can override it in file itself.
 
