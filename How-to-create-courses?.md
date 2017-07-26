@@ -17,13 +17,15 @@ Some other course can contain modules like this:
 And so on. Each module is placed in its directory. 
 Course shown above would have such directory tree:
 
-`Preparation to IELTS 2016`
-`|`
-`-- modules`
-  `|`
-  `|-- Listening`
-  `|-- Writing`
-  `|-- Reading`
+```
+Preparation to IELTS 2016`
+|
+-- modules
+  |
+  |-- Listening
+  |-- Writing
+  |-- Reading
+```
 
 Module can contain lessons and sub-modules, which is placed in directory_of_module/items/
 
