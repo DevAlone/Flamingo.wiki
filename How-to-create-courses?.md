@@ -18,7 +18,7 @@ And so on. Each module is placed in its directory.
 Course shown above would have such directory tree:
 
 ```
-Preparation to IELTS 2016`
+Preparation to IELTS 2016
 |
 -- modules
   |
