@@ -37,3 +37,36 @@ Sub-modules is represented by directories, as before, name of directory specifie
 
 Consider lesson file.
 
+```
+Description: this course will help you get 
+highest result on IELTS exam
+Level: 1
+[Pages]
+{1}
+    Content: something
+```
+
+Lesson file consists of sections which determines by string starts with [ and ends with ]. 
+There are following sections:
+
+* Info - general information about course(name, description, etc)
+* Pages
+
+By default files starts with info section, you don't have to point it explicit. 
+
+Info section contain values in such format:
+`key: value`
+For example:
+```
+Description: this course will help you get 
+highest result on IELTS exam
+Level: 1
+```
+_Note: all keys are case insensitive, you can write level or Level or even LeVeL(don't do it please). _
+Full description of info section is [here](https://github.com/DevAlone/Flamingo/wiki/Lesson-file-info-section)
+
+Pages section contains pages of course. To start pages section you should write `[Pages]` on new line.
+
+Page - is universal thing, it can be page with grammar rules, images, videos, etc and can contain answers in same formats. 
+
+To start new page you simply write `{1}` on new line where 1 - is page number 
