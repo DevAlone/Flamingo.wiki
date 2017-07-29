@@ -72,7 +72,7 @@ highest result on IELTS exam
 Level: 1
 ```
 
-_Note: all keys are case insensitive, you can write level or Level or even LeVeL(don't do it please). _
+_Note: all keys are case insensitive, you can write level or Level or even LeVeL(don't do it please)._
 
 Full description of info section is [here](https://github.com/DevAlone/Flamingo/wiki/Lesson-file-info-section)
 
