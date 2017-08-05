@@ -43,12 +43,12 @@ Sub-modules is represented by directories, as before, name of directory specifie
 Consider lesson file.
 
 ```
-Description: this course will help you get 
+description: this course will help you get 
 highest result on IELTS exam
-Level: 1
-[Pages]
+level: 1
+[pages]
 {1}
-    Content: something
+    content: something
 ```
 
 Lesson file consists of sections which determines by string starts with `[` and ends with `]`.
@@ -60,7 +60,7 @@ There are following sections:
 
 By default files starts with info section, you don't have to point it explicit. 
 
-Info section contain values in such format:
+**Info section** contain values in such format:
 
 `key: value`
 
@@ -76,10 +76,37 @@ _Note: all keys are case insensitive, you can write level or Level or even LeVeL
 
 Full description of info section is [here](https://github.com/DevAlone/Flamingo/wiki/Lesson-file-info-section)
 
-Pages section contains pages of course. To start pages section you should write `[Pages]` on new line.
+**Pages section** contains pages of course. To start pages section you should write `[pages]` on new line.
 
-Page - is universal thing, it can be page with grammar rules, images, videos, etc and can contain answers in same formats. 
+Page - is universal thing, it can be page with grammar rules, images, videos, etc and can contain answers in the same formats. 
 
-To start new page you simply write `{1}` on new line where 1 - is page number 
+To start new page you simply write `{1}` on new line where 1 - is page number.
 
-To be continued 
+### Page
+
+Page, like lesson, consists of sections which determines by line starts with `/` and ends with `/`
+
+There are following sections: 
+* Info - contain information about page like its type, content and so on
+* Answers - contain answers of page(may be skipped)
+
+By default pages starts with info section, you don't have to point it explicit. 
+
+**Info section** contain values in such format:
+
+`key: value`
+
+For example 
+
+```
+{1}
+  type: text
+  content: We use present simple when say about facts. 
+```
+
+`type` point to type of page(text, html, image, etc), full list of page types is [here](https://github.com/DevAlone/Flamingo/wiki/Types-of-page)
+
+`content` point to what the page will contain, if type is text it would be simple text without any formatting.
+
+The full list of compatible keys is [here](https://github.com/DevAlone/Flamingo/wiki/Page-info-section)
+
