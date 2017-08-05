@@ -3,3 +3,5 @@
   * ### [Course info.txt file](https://github.com/DevAlone/Flamingo/wiki/Course-info.txt-file)
   * ### [Module info.txt file](https://github.com/DevAlone/Flamingo/wiki/Module-info.txt-file)
   * ### [Lesson file info section](https://github.com/DevAlone/Flamingo/wiki/Lesson-file-info-section)
+  * ### [Page info section](https://github.com/DevAlone/Flamingo/wiki/Page-info-section)
+  * ### [Types of page](https://github.com/DevAlone/Flamingo/wiki/Types-of-page)
