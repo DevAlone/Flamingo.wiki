@@ -5,3 +5,4 @@
   * ### [Lesson file info section](https://github.com/DevAlone/Flamingo/wiki/Lesson-file-info-section)
   * ### [Page info section](https://github.com/DevAlone/Flamingo/wiki/Page-info-section)
   * ### [Types of page](https://github.com/DevAlone/Flamingo/wiki/Types-of-page)
+  * ### [Description of answers](https://github.com/DevAlone/Flamingo/wiki/Description-of-answers)
