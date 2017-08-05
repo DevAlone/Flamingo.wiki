@@ -110,3 +110,35 @@ For example
 
 The full list of compatible keys is [here](https://github.com/DevAlone/Flamingo/wiki/Page-info-section)
 
+**Answers section** contain answers of page.
+
+To add answers you shoud add key `right answers` to page.
+
+Each answer starts with `{a}` where a is letter of answer, it could be letter from a to z. Answer also contain values in such format:
+`key: value`
+
+Consider simple page:
+
+```
+{1}
+  type: html
+  content: What is synonym of <i>beautiful</i>
+  right answers: b
+  /answers/
+    {a}
+       type: text
+       content: ugly
+    {b} lovely
+```
+
+It's page of type html with content `What is synonym of <i>beautiful</i>`, two answers a and b, b is correct.
+
+Answer can contain type, but it isn't necessary with type of text, so you can skip it like in answer b. 
+
+Full description of answers is [here](https://github.com/DevAlone/Flamingo/wiki/Description-of-answers)
+
+## Examples
+
+// TODO: add examples with explanation
+
+Enjoy using my program :)
