@@ -16,6 +16,33 @@ Html markup.
 
 There are following keys:
  
-** content - html content of page
+* content - html content of page
+
+3. ### Image
+
+Image of one of [supported formats](http://doc.qt.io/qt-5/qimagereader.html#supportedImageFormats)
+
+There are following keys:
+
+* source - path to image file. Path is started from the courses directory. 
+
+4. ### Audio
+
+Audio of format supported by your OS. 
+
+There are following keys: 
+
+* source - path to audio file. Path is started from the courses directory
+
+
+4. ### Video
+
+Video of format supported by your OS. 
+
+There are following keys: 
+
+* source - path to video file. Path is started from the courses directory
+
+
 
 // TODO: write types of page
