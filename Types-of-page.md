@@ -6,7 +6,7 @@ Just simple text without any formatting.
 
 There are following keys: 
 
-** content - text of page
+* * content - text of page
 
 * ### Html
 
