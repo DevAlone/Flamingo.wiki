@@ -1,6 +1,6 @@
 There are following types of page:
 
-1. ### Text
+1. ### Text _(Used by default)_
 
 Just simple text without any formatting.
 
