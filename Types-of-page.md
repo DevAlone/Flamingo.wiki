@@ -42,7 +42,3 @@ Video of format supported by your OS.
 There are following keys: 
 
 * source - path to video file. Path is started from the courses directory
-
-
-
-// TODO: write types of page
