@@ -1,14 +1,14 @@
 There are following types of page:
 
-* ### Text
+1. ### Text
 
 Just simple text without any formatting.
 
 There are following keys: 
 
-* * content - text of page
+* content - text of page
 
-* ### Html
+2. ### Html
 
 Html markup. 
 
