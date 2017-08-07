@@ -2,9 +2,9 @@ There are following types of page:
 
 1. ### Text
 
-> This is used by default
-
 Just simple text without any formatting.
+
+> This is used by default
 
 There are following keys: 
 
