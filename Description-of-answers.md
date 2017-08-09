@@ -48,3 +48,15 @@ Video of format supported by your OS.
 There are following keys: 
 
 * source - path to video file. Path is started from the courses directory
+
+5. ### Mixed 
+
+Page of several formats. It can contain multiple objects. 
+
+There are following keys:
+
+* text content - simple text 
+* html content - html markup 
+* image source - path to image file. Path is started from the courses directory 
+* audio source - path to audio file. Path is started from the courses directory 
+* video source - path to video file. Path is started from the courses directory
