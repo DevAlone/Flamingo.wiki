@@ -51,7 +51,7 @@ There are following keys:
 
 5. ### Mixed 
 
-Page of several formats. It can contain multiple objects. 
+Answer of several formats. It can contain multiple objects. 
 
 There are following keys:
 
